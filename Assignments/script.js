@@ -64,3 +64,18 @@ if (markHigherBMI) {
 // § Data 1: Dolphins score 96, 108 and 89. Koalas score 88, 91 and 110
 // § Data Bonus 1: Dolphins score 97, 112 and 101. Koalas score 109, 95 and 123
 // § Data Bonus 2: Dolphins score 97, 112 and 101. Koalas score 109, 95 and 106
+
+console.log("------Coding Challenge No: 03-------");
+let dolphinAvg = (97 + 112 + 101) / 3;
+let koalasAvg = (109 + 95 + 106) / 3;
+console.log("Dolphin Average: ", dolphinAvg);
+console.log("Koalas Average: ", koalasAvg);
+if (dolphinAvg > koalasAvg && dolphinAvg >= 100) {
+  console.log("Dolphin wins the Trophy:", dolphinAvg, "Vs", koalasAvg);
+} else if (koalasAvg > dolphinAvg && koalasAvg >= 100) {
+  console.log("Koalas Wins the Trophy:", koalasAvg, "Vs", dolphinAvg);
+} else if (dolphinAvg == koalasAvg && dolphinAvg >= 100 && koalasAvg >= 100) {
+  console.log("Draw! No Team win the Trophy");
+} else {
+  console.log("No Team will win the Trophy! Fight Again");
+}
