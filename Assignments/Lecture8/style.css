@@ -1,0 +1,54 @@
+/* Universal Selector: * */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Element Selector:  */
+
+div{
+    height: 400px;
+    width: 800px;
+    margin: auto;
+    background-color: red;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border: 10px solid black;
+}
+/* class Selector */
+.box{
+    height: 400px;
+    width: 800px;
+    margin: auto;
+    background-color: green;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border: 10px solid black;  
+}
+/* id Selector */
+#container{
+    height: 400px;
+    width: 800px;
+    margin: auto;
+    background-color: brown !important;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border: 10px solid black;
+}
+
+/* 
+elements: 10
+class: 100
+id: 1000
+inline CSS: 10000
+important: 100000 
+*/
+
+.box p ul li a{
+    font-size: 20px;
+}
+a{
+    font-size: 40px;
+}
