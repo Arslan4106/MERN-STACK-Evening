@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess My Number</title>
+    <link rel="stylesheet" href="guess.css" class="css" />
+  </head>
+  <body>
+    <header>
+      <button class="again btn">Again!</button>
+      <h2 class="message">Guess My Number</h2>
+      <p class="between">(Between 1 & 20)</p>
+    </header>
+    <hr />
+    <div class="secretNumber">?</div>
+    <div class="content">
+      <div class="leftContent">
+        <input type="number" /><br />
+        <br />
+        <button class="btn check">Check</button>
+      </div>
+      <div class="rightContent">
+        <h4>Start Guessing...</h4>
+        <p class="scoreLabel">Score: <span class="score">20</span></p>
+        <p class="highestScoreLabel">
+          Highest Score:<span class="highetsScore">0</span>
+        </p>
+      </div>
+    </div>
+  </body>
+  <script src="guess.js"></script>
+</html>

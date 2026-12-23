@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+    background-color: rgb(44, 44, 44);
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 50vh;
+    padding: 10px 20px;
+}
+header h2{
+    font-size:60px;
+    margin-top: 120px;
+}
+header p{
+    font-size: 30px;
+    font-weight: bold;
+}
+.btn{
+    height: 50px;
+    font-size: 20px;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.secretNumber{
+  height: 70px;
+  width: 100px;
+  background-color: white;
+  color: black;
+  font-size: 40px;
+  font-weight: bold;
+  /* text-align: center; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 42%;
+  top: 53%;
+  transform: translate(50%, -50%);
+}
+hr {
+    height: 4px;
+    background-color: white;
+}
+.content{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+}
+input{
+    height: 60px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    width: 160px;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+h4{
+    font-size: 30px;
+    margin-bottom: 30px;
+}

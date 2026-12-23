@@ -1,0 +1,11 @@
+let secretNumber = Math.trunc(Math.random() * 20) + 1;
+console.log(secretNumber);
+document.querySelector(".secretNumber").textContent = secretNumber;
+let btn = document.querySelector(".again").textContent;
+btn = "Click me";
+console.log(btn);
+document.querySelector(".again").textContent = "Click";
+let heading = document.querySelector(".message").textContent;
+console.log(heading);
+document.querySelector(".message").textContent = "Guess the Secret Number";
+document.querySelector(".between").textContent = "(Guess Number b/w 1 & 20)";
